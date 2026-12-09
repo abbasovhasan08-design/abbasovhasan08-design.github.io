@@ -28,10 +28,18 @@ body {
 }
 
 .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
   height: 88px;
   border-bottom: 1px solid rgba(20, 33, 61, 0.08);
   background: rgba(247, 245, 241, 0.88);
   backdrop-filter: blur(12px);
+  transition: box-shadow 180ms ease;
+}
+
+.site-header.scrolled {
+  box-shadow: 0 8px 24px rgba(20, 33, 61, 0.08);
 }
 
 .nav-container {
