@@ -55,13 +55,7 @@ body {
   color: var(--blue);
 }
 
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 36px;
-}
-
-.nav-links a {
+.home-menu {
   position: relative;
   color: var(--muted);
   font-size: 0.95rem;
@@ -70,7 +64,7 @@ body {
   transition: color 180ms ease;
 }
 
-.nav-links a::after {
+.home-menu::after {
   content: "";
   position: absolute;
   left: 0;
@@ -82,32 +76,14 @@ body {
   transition: transform 180ms ease;
 }
 
-.nav-links a:hover,
-.nav-links a.active {
+.home-menu:hover,
+.home-menu {
   color: var(--navy);
 }
 
-.nav-links a:hover::after,
-.nav-links a.active::after {
+.home-menu::after,
+.home-menu:hover::after {
   transform: scaleX(1);
-}
-
-.nav-toggle {
-  display: none;
-  width: 42px;
-  height: 42px;
-  border: 0;
-  background: transparent;
-  cursor: pointer;
-}
-
-.nav-toggle span {
-  display: block;
-  width: 24px;
-  height: 2px;
-  margin: 5px auto;
-  background: var(--navy);
-  transition: 180ms ease;
 }
 
 .hero {
@@ -167,33 +143,6 @@ h1 span {
   font-size: 1rem;
 }
 
-.cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  margin-top: 32px;
-  padding: 14px 20px;
-  border: 1px solid var(--navy);
-  color: var(--navy);
-  font-size: 0.92rem;
-  font-weight: 700;
-  text-decoration: none;
-  transition: 180ms ease;
-}
-
-.cta span {
-  transition: transform 180ms ease;
-}
-
-.cta:hover {
-  color: var(--white);
-  background: var(--navy);
-}
-
-.cta:hover span {
-  transform: translateX(4px);
-}
-
 .portrait-wrap {
   position: relative;
   width: min(390px, 100%);
@@ -222,33 +171,6 @@ h1 span {
   filter: saturate(0.9);
 }
 
-.about {
-  width: min(1120px, calc(100% - 48px));
-  height: 80px;
-  margin: 0 auto;
-  display: flex;
-  align-items: center;
-  gap: 18px;
-}
-
-.section-label {
-  color: var(--muted);
-  font-size: 0.75rem;
-  font-weight: 800;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
-.about-line {
-  width: 70px;
-  height: 1px;
-  background: var(--sky);
-}
-
-.anchor {
-  display: block;
-}
-
 @keyframes fade-up {
   from {
     opacity: 0;
@@ -275,54 +197,8 @@ h1 span {
   }
 
   .nav-container,
-  .hero,
-  .about {
+  .hero {
     width: min(100% - 32px, 680px);
-  }
-
-  .nav-toggle {
-    display: block;
-  }
-
-  .nav-links {
-    position: absolute;
-    z-index: 10;
-    top: 72px;
-    left: 16px;
-    right: 16px;
-    display: none;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0;
-    padding: 10px 20px;
-    border: 1px solid rgba(20, 33, 61, 0.08);
-    background: var(--white);
-    box-shadow: 0 16px 36px rgba(20, 33, 61, 0.1);
-  }
-
-  .nav-links.open {
-    display: flex;
-  }
-
-  .nav-links a {
-    width: 100%;
-    padding: 13px 0;
-  }
-
-  .nav-links a::after {
-    display: none;
-  }
-
-  .nav-toggle.open span:nth-child(1) {
-    transform: translateY(7px) rotate(45deg);
-  }
-
-  .nav-toggle.open span:nth-child(2) {
-    opacity: 0;
-  }
-
-  .nav-toggle.open span:nth-child(3) {
-    transform: translateY(-7px) rotate(-45deg);
   }
 
   .hero {
